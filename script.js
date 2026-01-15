@@ -24,7 +24,7 @@ function loadTasks() {
     const tasks = JSON.parse(storedTasks);
 
     tasks.forEach(function (task) {
-      createTaskElement(task.text, task.isCompleted);
+      createTaskElement(task.text, task.completed);
     });
   }
 }
