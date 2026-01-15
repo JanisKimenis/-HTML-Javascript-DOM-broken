@@ -59,6 +59,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     taskListContainer.appendChild(listItem);
+
+    return listItem;
   }
 
   function addTask() {
@@ -75,13 +77,13 @@ document.addEventListener("DOMContentLoaded", function () {
     taskInput.value = "";
     taskInput.focus();
   }
-  addTaskButton.addEventListener("click", addTask());
 
   taskInput.addEventListener("keypress", function (event) {
     if (event.key === "Enter") {
       addTask();
     }
   });
+  addTaskButton.addEventListener("click", addTask());
 
   loadTasks();
 });
